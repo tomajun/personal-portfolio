@@ -90,7 +90,7 @@ npm run build
 
 ### AWS Amplify（持续部署）
 
-代码推送到 GitHub 后，在 Amplify 控制台连上这个仓库即可。关键配置：
+仓库里已自带 `amplify.yml`，Amplify 会自动读取构建配置，无需手动填写。在 Amplify 控制台连上这个仓库即可。关键配置如下（供核对）：
 
 | 配置项 | 值 |
 |--------|-----|
